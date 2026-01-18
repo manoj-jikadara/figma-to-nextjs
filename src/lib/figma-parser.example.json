@@ -1,0 +1,74 @@
+{
+  "$schema": "This is an example AST output from parseFigmaToAST()",
+  "description": "Example AST structure after parsing Figma JSON",
+  "example": {
+    "pages": [
+      {
+        "id": "page-id-1",
+        "name": "Page 1",
+        "frames": [
+          {
+            "id": "frame-id-1",
+            "name": "Frame 1",
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 812,
+            "flex": {
+              "direction": "column",
+              "gap": 16
+            },
+            "children": [
+              {
+                "id": "container-id-1",
+                "name": "Header",
+                "type": "container",
+                "x": 0,
+                "y": 0,
+                "width": 375,
+                "height": 64,
+                "flex": {
+                  "direction": "row",
+                  "gap": 12
+                },
+                "children": [
+                  {
+                    "id": "text-id-1",
+                    "name": "Title",
+                    "type": "text",
+                    "x": 16,
+                    "y": 20,
+                    "width": 200,
+                    "height": 24,
+                    "content": "Welcome"
+                  }
+                ]
+              },
+              {
+                "id": "rectangle-id-1",
+                "name": "Button",
+                "type": "container",
+                "x": 16,
+                "y": 100,
+                "width": 343,
+                "height": 48,
+                "children": [
+                  {
+                    "id": "text-id-2",
+                    "name": "Button Text",
+                    "type": "text",
+                    "x": 171.5,
+                    "y": 12,
+                    "width": 100,
+                    "height": 24,
+                    "content": "Click Me"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
